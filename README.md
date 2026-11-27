@@ -24,13 +24,7 @@
 ---
 [![](https://komarev.com/ghpvc/?username=Evtone&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->- 👋 Hi, I’m @Evtone
-- 👀 I’m interested in AI,ML,Data science 
-- 🌱 I’m currently learning MLOps and DevOps. 
-- 💞️ I’m looking to collaborate on a few personal projects 
-- 📫 How to reach me elvisokoo0@gmail.com 
-- 😄 Pronouns: He
-- ⚡ Fun fact: 
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->-
 
 <!---
 Evtone/Evtone is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
